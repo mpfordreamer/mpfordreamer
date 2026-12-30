@@ -31,6 +31,12 @@ I’m an AI Engineer and Web Developer passionate about building AI-powered plat
 
 ## Professional Experiences
 
+### AI Engineer – Paperless Hospital  
+**Feb 2026 – Present**
+- Built production RAG, OCR, AI medical scribe (voice-to-text), and multi-agent LangGraph pipelines in Python and FastAPI for BPJS medical record/claim review, medical cost control AI, and clinical SOAP note drafting at RSUP Prof. Dr. I.G.N.G. Ngoerah.
+- Automated clinical PDF processing (up to 100 pages per document) with LightOnOCR, Qdrant vector retrieval, and LangGraph, processing 50,000+ clinical documents per month at 94%+ validation accuracy and reducing manual review time by 70%.
+- Deployed and benchmarked self-hosted LLMs and streaming clinical speech-to-text on on-premise Linux GPU servers with Docker, vLLM, and k6 load testing, and built hospital management financial/operational dashboards.
+
 ### AI Prompt Engineer – Alignerrr (Freelance)  
 **Mar 2025 – Present**
 - Designed and tested prompts for various LLMs (ChatGPT, Gemini) across client projects.  
