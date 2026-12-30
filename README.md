@@ -79,5 +79,5 @@ I’m an AI Engineer and Web Developer passionate about building AI-powered plat
 ---
 
 <p align="center">
-  © 2025 <a href="https://github.com/mpfordreamer">De Mahesta</a>
+  © 2027 <a href="https://github.com/mpfordreamer">De Mahesta</a>
 </p>
